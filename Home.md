@@ -5,3 +5,5 @@
 [Burndown chart - Sprint 2](http://pokit.org/get/?ed00afe8be59af985d770202cd0f08be.jpg)
 
 [Burndown chart - Sprint 3.1 (halfsprint)](http://pokit.org/get/?276f66f49f1bd5308cd1fd2eb0776841.jpg)
+
+[Burndown chart - Sprint 3](http://pokit.org/get/?896e79c329c41ce77dae7dfb3d53e48d.jpg)
